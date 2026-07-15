@@ -69,7 +69,7 @@ const CreateTask = () => {
               onChange={(e) => {
                 setTask(e.target.value);
               }}
-              className=" text-sm border-2 rounded mt-2 px-6 py-1 text-white"
+              className=" text-sm border-2 rounded mt-2 px-30 py-1 placeholder:text-white"
               type="text"
               placeholder=" Make a UI design"
             />
@@ -81,7 +81,7 @@ const CreateTask = () => {
               onChange={(e) => {
                 setDate(e.target.value);
               }}
-              className="text-sm border-2 rounded mt-1 px-12 py-1"
+              className="text-sm border-2 rounded mt-1 px-35 py-1 placeholder:text-white"
               type="date"
             />
           </div>
@@ -92,7 +92,7 @@ const CreateTask = () => {
               onChange={(e) => {
                 setAssignTo(e.target.value);
               }}
-              className="text-sm border-2 rounded mt-1 px-6 py-1"
+              className="text-sm border-2 rounded mt-1 px-30 py-1 placeholder:text-white"
               type="text"
               placeholder="Assign name"
             />
@@ -104,7 +104,7 @@ const CreateTask = () => {
               onChange={(e) => {
                 setCategory(e.target.value);
               }}
-              className="text-sm border-2 rounded mt-1 px-6 py-1"
+              className="text-sm border-2 rounded mt-1 px-30 py-1 placeholder:text-white"
               type="text"
               placeholder="Design, dev , etc"
             />
@@ -117,7 +117,7 @@ const CreateTask = () => {
             onChange={(e) => {
               setTaskDescription(e.target.value);
             }}
-            className="border rounded mt-2"
+            className="border rounded mt-2 placeholder:text-white font-medium"
             name=""
             id=""
             cols="30"

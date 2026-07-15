@@ -6,7 +6,7 @@ import AllTask from "../other/AllTask";
 const AdminDashboard = (props) => {
   return (
     <div className="h-screen w-full p-10">
-      <Header changeUser={props.changeUser}/>
+      <Header data={props} changeUser={props.changeUser}/>
       <CreateTask/>
       <AllTask/>
     </div>
